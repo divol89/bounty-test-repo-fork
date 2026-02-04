@@ -1,0 +1,12 @@
+{
+  "name": "bounty-test-repo",
+  "version": "1.0.0",
+  "description": "Test repository for bounty #8 - Password reset fix",
+  "main": "src/passwordReset.js",
+  "scripts": {
+    "test": "node tests/passwordReset.test.js"
+  },
+  "keywords": ["bounty", "password-reset"],
+  "author": "",
+  "license": "MIT"
+}
